@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 export default function Labels() {
   const labels = [
     { name: "Agya Sounds", country: "Brasil", role: "Release Label" },
-    { name: "Katayy Records", country: "Brasil", role: "Release Partner" },
+    { name: "Katayy Records", country: "Brasil", role: "Release Label" },
   ];
 
   return (
